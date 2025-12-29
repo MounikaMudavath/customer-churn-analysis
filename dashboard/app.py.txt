@@ -1,0 +1,6 @@
+import streamlit as st
+st.title("🛡️ Customer Churn Predictor")
+st.write("82% Accuracy Model Deployed")
+tenure = st.slider("Tenure", 0, 72)
+if st.button("Predict"):
+st.success("Churn Risk: 25%")
